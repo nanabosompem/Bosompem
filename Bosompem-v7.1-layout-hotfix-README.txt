@@ -1,0 +1,9 @@
+BOSOMPEM v7.1 LAYOUT HOTFIX
+
+This is a small CSS-only repair for the blank main workspace.
+
+Apply it by opening the repository's style.css, choosing Edit, scrolling to the VERY END, and appending the complete contents of bosompem-layout-hotfix.css. Do not delete or replace existing CSS. Commit the change to the main branch.
+
+The patch restores the nav overlay and drawer to absolute positioning so the drawer no longer consumes the phone-container's vertical flex space. It also explicitly preserves the header, viewport, and bottom navigation stacking/layout.
+
+No JavaScript, stored conversations, API keys, IndexedDB data, or reminder data are changed.
